@@ -1,0 +1,34 @@
+{
+  "name": "CalculatorNumber",
+  "version": "1.0",
+  "description": "Number item where users type expressions like 12*5+3 and get the calculated result on Enter or blur.",
+  "keywords": ["calculator", "number", "item", "expression", "input"],
+  "homepage": "https://github.com/Kaisar-Ahmad-DB/apex-calculator-number-plugin",
+  "bugs": {
+    "url": "https://github.com/Kaisar-Ahmad-DB/apex-calculator-number-plugin/issues",
+    "email": "kaisarahmed001@gmail.com"
+  },
+  "license": "MIT",
+  "commercial": "No",
+  "author": {
+    "name": "Kaisar Ahmad",
+    "email": "kaisarahmed001@gmail.com",
+    "url": "https://www.linkedin.com/in/kaisar-ahmad-81b191100/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kaisar-Ahmad-DB/apex-calculator-number-plugin.git"
+  },
+  "oracle": {
+    "versions": ["19.0.0.0"],
+    "apex": {
+      "versions": ["26.2.0"],
+      "plugin": {
+        "internalName": "PAGE_ITEM_CALCULATOR",
+        "type": "item",
+        "demo": "https://oracleapex.com/ords/r/ddd42_lab/master-detail-generator/page-item-calculator",
+        "previewImage": "https://raw.githubusercontent.com/Kaisar-Ahmad-DB/apex-calculator-number-plugin/main/screenshots/demo.gif"
+      }
+    }
+  }
+}
